@@ -1,0 +1,1655 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20253.26.0109.0333                               -->
+<workbook original-version='18.1' source-build='2025.3.2 (20253.26.0109.0333)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Lenskart India' inline='true' name='federated.14l84c81lduay11doac6x0vss7wq' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Lenskart India' name='textscan.1kgevjh12iexhk16lr6pj0km3irs'>
+            <connection class='textscan' directory='C:/Users/91790/OneDrive/Desktop/nazila' filename='Lenskart India.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1kgevjh12iexhk16lr6pj0km3irs' name='Lenskart India.csv' table='[Lenskart India#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='string' name='order_id' ordinal='0' />
+            <column datatype='date' name='order_date' ordinal='1' />
+            <column datatype='string' name='city' ordinal='2' />
+            <column datatype='string' name='state' ordinal='3' />
+            <column datatype='string' name='sales_channel' ordinal='4' />
+            <column datatype='string' name='store_type' ordinal='5' />
+            <column datatype='string' name='product_category' ordinal='6' />
+            <column datatype='integer' name='quantity' ordinal='7' />
+            <column datatype='integer' name='unit_price' ordinal='8' />
+            <column datatype='integer' name='discount_percent' ordinal='9' />
+            <column datatype='real' name='net_sales_amount' ordinal='10' />
+            <column datatype='string' name='payment_mode' ordinal='11' />
+            <column datatype='string' name='customer_gender' ordinal='12' />
+            <column datatype='integer' name='customer_age' ordinal='13' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Lenskart India.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>order_id</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[order_id]</local-name>
+            <parent-name>[Lenskart India.csv]</parent-name>
+            <remote-alias>order_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>order_date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[order_date]</local-name>
+            <parent-name>[Lenskart India.csv]</parent-name>
+            <remote-alias>order_date</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>city</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[city]</local-name>
+            <parent-name>[Lenskart India.csv]</parent-name>
+            <remote-alias>city</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>state</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[state]</local-name>
+            <parent-name>[Lenskart India.csv]</parent-name>
+            <remote-alias>state</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sales_channel</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sales_channel]</local-name>
+            <parent-name>[Lenskart India.csv]</parent-name>
+            <remote-alias>sales_channel</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>store_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[store_type]</local-name>
+            <parent-name>[Lenskart India.csv]</parent-name>
+            <remote-alias>store_type</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>product_category</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[product_category]</local-name>
+            <parent-name>[Lenskart India.csv]</parent-name>
+            <remote-alias>product_category</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>quantity</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[quantity]</local-name>
+            <parent-name>[Lenskart India.csv]</parent-name>
+            <remote-alias>quantity</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>unit_price</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[unit_price]</local-name>
+            <parent-name>[Lenskart India.csv]</parent-name>
+            <remote-alias>unit_price</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>discount_percent</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[discount_percent]</local-name>
+            <parent-name>[Lenskart India.csv]</parent-name>
+            <remote-alias>discount_percent</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>net_sales_amount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[net_sales_amount]</local-name>
+            <parent-name>[Lenskart India.csv]</parent-name>
+            <remote-alias>net_sales_amount</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>payment_mode</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[payment_mode]</local-name>
+            <parent-name>[Lenskart India.csv]</parent-name>
+            <remote-alias>payment_mode</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_gender</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[customer_gender]</local-name>
+            <parent-name>[Lenskart India.csv]</parent-name>
+            <remote-alias>customer_gender</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customer_age</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[customer_age]</local-name>
+            <parent-name>[Lenskart India.csv]</parent-name>
+            <remote-alias>customer_age</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='AVERAGE ORDER VALUE' datatype='real' name='[Calculation_0517608086171648]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([net_sales_amount])/ COUNTD([order_id])' />
+      </column>
+      <column caption='SEGMENT' datatype='string' name='[Calculation_0517608094253057]' role='measure' type='nominal'>
+        <calculation class='tableau' formula='IF SUM([net_sales_amount]) &gt;= 10000 THEN &quot;High Value&quot;&#13;&#10;ELSEIF SUM([net_sales_amount]) &gt;= 5000 THEN &quot;Medium Value&quot;&#13;&#10;ELSE &quot;Low Value&quot;&#13;&#10;END' />
+      </column>
+      <column caption='revenue in crores' datatype='real' name='[Calculation_0895016989913088]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([net_sales_amount])/10000000' />
+      </column>
+      <column aggregation='None' caption='Customer Age (bin)' datatype='integer' name='[Customer Age (bin)]' role='dimension' type='ordinal'>
+        <calculation class='bin' decimals='0' formula='[customer_age]' peg='0' size='5' />
+      </column>
+      <column caption='Lenskart India.csv' datatype='table' name='[__tableau_internal_object_id__].[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]' role='measure' type='quantitative' />
+      <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column caption='Customer Age' datatype='integer' name='[customer_age]' role='measure' type='quantitative' />
+      <column caption='Customer Gender' datatype='string' name='[customer_gender]' role='dimension' type='nominal' />
+      <column caption='Discount Percent' datatype='integer' name='[discount_percent]' role='measure' type='quantitative' />
+      <column caption='Net Sales Amount' datatype='real' name='[net_sales_amount]' role='measure' type='quantitative' />
+      <column caption='Order Date' datatype='date' name='[order_date]' role='dimension' type='ordinal' />
+      <column caption='Order Id' datatype='string' name='[order_id]' role='dimension' type='nominal' />
+      <column caption='Payment Mode' datatype='string' name='[payment_mode]' role='dimension' type='nominal' />
+      <column caption='Product Category' datatype='string' name='[product_category]' role='dimension' type='nominal' />
+      <column caption='Quantity' datatype='integer' name='[quantity]' role='measure' type='quantitative' />
+      <column caption='Sales Channel' datatype='string' name='[sales_channel]' role='dimension' type='nominal' />
+      <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Store Type' datatype='string' name='[store_type]' role='dimension' type='nominal' />
+      <column caption='Unit Price' datatype='integer' name='[unit_price]' role='measure' type='quantitative' />
+      <column-instance column='[customer_gender]' derivation='None' name='[none:customer_gender:nk]' pivot='key' type='nominal' />
+      <drill-paths>
+        <drill-path name='state, city'>
+          <field>[state]</field>
+          <field>[city]</field>
+        </drill-path>
+      </drill-paths>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/91790/AppData/Local/Temp/TableauTemp/#TableauTemp_0v286371wt7nlu124zcxw0h9x12d.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='06/15/2026 08:55:09 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>order_id</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[order_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>order_id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Lenskart India.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>150000</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>order_date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[order_date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>order_date</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Lenskart India.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>6587</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>city</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[city]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>city</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Lenskart India.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>23</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>state</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[state]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>state</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Lenskart India.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>16</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>sales_channel</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[sales_channel]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>sales_channel</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Lenskart India.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>store_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[store_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>store_type</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Lenskart India.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>product_category</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[product_category]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>product_category</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Lenskart India.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>quantity</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[quantity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>quantity</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Lenskart India.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>unit_price</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[unit_price]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>unit_price</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Lenskart India.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>19600</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>discount_percent</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[discount_percent]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>discount_percent</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Lenskart India.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>net_sales_amount</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[net_sales_amount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>net_sales_amount</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Lenskart India.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>56344</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>payment_mode</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[payment_mode]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>payment_mode</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Lenskart India.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>customer_gender</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[customer_gender]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>customer_gender</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Lenskart India.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>customer_age</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[customer_age]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>customer_age</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Lenskart India.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>47</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Lenskart India.csv_00A27EE5E210439D8200BFC088454276]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:customer_gender:nk]' type='palette'>
+            <map to='#2a5783'>
+              <bucket>&quot;Female&quot;</bucket>
+            </map>
+            <map to='#6a9bc3'>
+              <bucket>&quot;Male&quot;</bucket>
+            </map>
+            <map to='#b9ddf1'>
+              <bucket>&quot;Other&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Lenskart India.csv' id='Lenskart India.csv_00A27EE5E210439D8200BFC088454276'>
+            <properties context=''>
+              <relation connection='textscan.1kgevjh12iexhk16lr6pj0km3irs' name='Lenskart India.csv' table='[Lenskart India#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='string' name='order_id' ordinal='0' />
+                  <column datatype='date' name='order_date' ordinal='1' />
+                  <column datatype='string' name='city' ordinal='2' />
+                  <column datatype='string' name='state' ordinal='3' />
+                  <column datatype='string' name='sales_channel' ordinal='4' />
+                  <column datatype='string' name='store_type' ordinal='5' />
+                  <column datatype='string' name='product_category' ordinal='6' />
+                  <column datatype='integer' name='quantity' ordinal='7' />
+                  <column datatype='integer' name='unit_price' ordinal='8' />
+                  <column datatype='integer' name='discount_percent' ordinal='9' />
+                  <column datatype='real' name='net_sales_amount' ordinal='10' />
+                  <column datatype='string' name='payment_mode' ordinal='11' />
+                  <column datatype='string' name='customer_gender' ordinal='12' />
+                  <column datatype='integer' name='customer_age' ordinal='13' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <worksheets>
+    <worksheet name='AGE GROUP ANALYSIS'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Lenskart India' name='federated.14l84c81lduay11doac6x0vss7wq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14l84c81lduay11doac6x0vss7wq'>
+            <column aggregation='None' caption='Customer Age (bin)' datatype='integer' name='[Customer Age (bin)]' role='dimension' type='ordinal'>
+              <calculation class='bin' decimals='0' formula='[customer_age]' peg='0' size='5' />
+            </column>
+            <column-instance column='[order_id]' derivation='Count' name='[cnt:order_id:qk]' pivot='key' type='quantitative' />
+            <column caption='Customer Age' datatype='integer' name='[customer_age]' role='measure' type='quantitative' />
+            <column-instance column='[Customer Age (bin)]' derivation='None' name='[none:Customer Age (bin):ok]' pivot='key' type='ordinal' />
+            <column caption='Order Id' datatype='string' name='[order_id]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.14l84c81lduay11doac6x0vss7wq].[cnt:order_id:qk]</rows>
+        <cols>[federated.14l84c81lduay11doac6x0vss7wq].[none:Customer Age (bin):ok]</cols>
+        <show-full-range>
+          <column>[federated.14l84c81lduay11doac6x0vss7wq].[Customer Age (bin)]</column>
+        </show-full-range>
+      </table>
+      <simple-id uuid='{4A0B93F7-0FF3-4F2F-890B-139D2ACACA99}' />
+    </worksheet>
+    <worksheet name='AOV'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Lenskart India' name='federated.14l84c81lduay11doac6x0vss7wq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14l84c81lduay11doac6x0vss7wq'>
+            <column caption='AVERAGE ORDER VALUE' datatype='real' name='[Calculation_0517608086171648]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([net_sales_amount])/ COUNTD([order_id])' />
+            </column>
+            <column caption='Net Sales Amount' datatype='real' name='[net_sales_amount]' role='measure' type='quantitative' />
+            <column caption='Order Id' datatype='string' name='[order_id]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0517608086171648]' derivation='User' name='[usr:Calculation_0517608086171648:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-size' field='[federated.14l84c81lduay11doac6x0vss7wq].[usr:Calculation_0517608086171648:qk]' value='28' />
+            <format attr='text-align' field='[federated.14l84c81lduay11doac6x0vss7wq].[usr:Calculation_0517608086171648:qk]' value='center' />
+            <format attr='vertical-align' field='[federated.14l84c81lduay11doac6x0vss7wq].[usr:Calculation_0517608086171648:qk]' value='center' />
+            <format attr='text-format' field='[federated.14l84c81lduay11doac6x0vss7wq].[usr:Calculation_0517608086171648:qk]' value='*₹#,##0' />
+            <format attr='color' field='[federated.14l84c81lduay11doac6x0vss7wq].[usr:Calculation_0517608086171648:qk]' value='#4e79a7' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-size' value='28' />
+            <format attr='font-weight' value='bold' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.14l84c81lduay11doac6x0vss7wq].[usr:Calculation_0517608086171648:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{C13A8691-9832-49DE-A4FC-6D179D722F94}' />
+    </worksheet>
+    <worksheet name='CATEGORY PERFORMANCE'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Lenskart India' name='federated.14l84c81lduay11doac6x0vss7wq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14l84c81lduay11doac6x0vss7wq'>
+            <column caption='Net Sales Amount' datatype='real' name='[net_sales_amount]' role='measure' type='quantitative' />
+            <column-instance column='[product_category]' derivation='None' name='[none:product_category:nk]' pivot='key' type='nominal' />
+            <column caption='Product Category' datatype='string' name='[product_category]' role='dimension' type='nominal' />
+            <column-instance column='[net_sales_amount]' derivation='Sum' name='[sum:net_sales_amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.14l84c81lduay11doac6x0vss7wq].[sum:net_sales_amount:qk]</rows>
+        <cols>[federated.14l84c81lduay11doac6x0vss7wq].[none:product_category:nk]</cols>
+      </table>
+      <simple-id uuid='{D08C9C9C-03A0-4B08-AEC8-E85DF8A8B876}' />
+    </worksheet>
+    <worksheet name='MONTHLY REVENUE TREND'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Lenskart India' name='federated.14l84c81lduay11doac6x0vss7wq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14l84c81lduay11doac6x0vss7wq'>
+            <column-instance column='[order_date]' derivation='Month' name='[mn:order_date:ok]' pivot='key' type='ordinal' />
+            <column caption='Net Sales Amount' datatype='real' name='[net_sales_amount]' role='measure' type='quantitative' />
+            <column caption='Order Date' datatype='date' name='[order_date]' role='dimension' type='ordinal' />
+            <column-instance column='[net_sales_amount]' derivation='Sum' name='[sum:net_sales_amount:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[order_date]' derivation='Year' name='[yr:order_date:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.14l84c81lduay11doac6x0vss7wq].[yr:order_date:ok]'>
+            <groupfilter function='member' level='[yr:order_date:ok]' member='2025' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.14l84c81lduay11doac6x0vss7wq].[yr:order_date:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.14l84c81lduay11doac6x0vss7wq].[sum:net_sales_amount:qk]</rows>
+        <cols>[federated.14l84c81lduay11doac6x0vss7wq].[mn:order_date:ok]</cols>
+      </table>
+      <simple-id uuid='{F83EE53D-081B-4F53-A7C7-190D6DD06682}' />
+    </worksheet>
+    <worksheet name='QTY SOLD'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Lenskart India' name='federated.14l84c81lduay11doac6x0vss7wq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14l84c81lduay11doac6x0vss7wq'>
+            <column caption='Quantity' datatype='integer' name='[quantity]' role='measure' type='quantitative' />
+            <column-instance column='[quantity]' derivation='Sum' name='[sum:quantity:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-size' field='[federated.14l84c81lduay11doac6x0vss7wq].[sum:quantity:qk]' value='28' />
+            <format attr='color' field='[federated.14l84c81lduay11doac6x0vss7wq].[sum:quantity:qk]' value='#4e79a7' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-size' value='28' />
+            <format attr='font-weight' value='bold' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.14l84c81lduay11doac6x0vss7wq].[sum:quantity:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{34D1589D-04F1-4A37-890F-9CCBDF521E9C}' />
+    </worksheet>
+    <worksheet name='SALES BY GENDER'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Lenskart India' name='federated.14l84c81lduay11doac6x0vss7wq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14l84c81lduay11doac6x0vss7wq'>
+            <column caption='Customer Gender' datatype='string' name='[customer_gender]' role='dimension' type='nominal' />
+            <column caption='Net Sales Amount' datatype='real' name='[net_sales_amount]' role='measure' type='quantitative' />
+            <column-instance column='[customer_gender]' derivation='None' name='[none:customer_gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[net_sales_amount]' derivation='Sum' name='[sum:net_sales_amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.14l84c81lduay11doac6x0vss7wq].[none:customer_gender:nk]' />
+              <wedge-size column='[federated.14l84c81lduay11doac6x0vss7wq].[sum:net_sales_amount:qk]' />
+              <size column='[federated.14l84c81lduay11doac6x0vss7wq].[sum:net_sales_amount:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{9BA9693C-4CFF-443D-B89E-66B47DEC1777}' />
+    </worksheet>
+    <worksheet name='STATE REVENUE MAP'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Lenskart India' name='federated.14l84c81lduay11doac6x0vss7wq' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.14l84c81lduay11doac6x0vss7wq'>
+            <column caption='Net Sales Amount' datatype='real' name='[net_sales_amount]' role='measure' type='quantitative' />
+            <column-instance column='[state]' derivation='None' name='[none:state:nk]' pivot='key' type='nominal' />
+            <column caption='State' datatype='string' name='[state]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[net_sales_amount]' derivation='Sum' name='[sum:net_sales_amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.14l84c81lduay11doac6x0vss7wq].[Longitude (generated)]' field-type='quantitative' max='12570747.906740967' min='5092479.5417182837' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.14l84c81lduay11doac6x0vss7wq].[Latitude (generated)]' field-type='quantitative' max='5196068.0728630368' min='542521.08695844002' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.14l84c81lduay11doac6x0vss7wq].[sum:net_sales_amount:qk]' />
+              <lod column='[federated.14l84c81lduay11doac6x0vss7wq].[none:state:nk]' />
+              <geometry column='[federated.14l84c81lduay11doac6x0vss7wq].[Geometry (generated)]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.14l84c81lduay11doac6x0vss7wq].[Latitude (generated)]</rows>
+        <cols>[federated.14l84c81lduay11doac6x0vss7wq].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{C4A6D285-91F5-454B-9B65-736C74A9DF59}' />
+    </worksheet>
+    <worksheet name='TOP CITIES'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Lenskart India' name='federated.14l84c81lduay11doac6x0vss7wq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14l84c81lduay11doac6x0vss7wq'>
+            <column caption='City' datatype='string' name='[city]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column caption='Net Sales Amount' datatype='real' name='[net_sales_amount]' role='measure' type='quantitative' />
+            <column-instance column='[city]' derivation='None' name='[none:city:nk]' pivot='key' type='nominal' />
+            <column-instance column='[net_sales_amount]' derivation='Sum' name='[sum:net_sales_amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.14l84c81lduay11doac6x0vss7wq].[none:city:nk]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([net_sales_amount])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:city:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.14l84c81lduay11doac6x0vss7wq].[none:city:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.14l84c81lduay11doac6x0vss7wq].[none:city:nk]</rows>
+        <cols>[federated.14l84c81lduay11doac6x0vss7wq].[sum:net_sales_amount:qk]</cols>
+      </table>
+      <simple-id uuid='{445E0DF5-58EC-4906-834C-C438DE19A0BE}' />
+    </worksheet>
+    <worksheet name='TOTAL ORDERS'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Lenskart India' name='federated.14l84c81lduay11doac6x0vss7wq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14l84c81lduay11doac6x0vss7wq'>
+            <column-instance column='[order_id]' derivation='CountD' name='[ctd:order_id:qk]' pivot='key' type='quantitative' />
+            <column caption='Order Id' datatype='string' name='[order_id]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-size' field='[federated.14l84c81lduay11doac6x0vss7wq].[ctd:order_id:qk]' value='28' />
+            <format attr='color' field='[federated.14l84c81lduay11doac6x0vss7wq].[ctd:order_id:qk]' value='#4e79a7' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='28' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.14l84c81lduay11doac6x0vss7wq].[ctd:order_id:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{D88BC2E2-8A29-48EC-A99B-9BF96D8BA8E0}' />
+    </worksheet>
+    <worksheet name='TOTAL REVENUE'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Lenskart India' name='federated.14l84c81lduay11doac6x0vss7wq' />
+          </datasources>
+          <datasource-dependencies datasource='federated.14l84c81lduay11doac6x0vss7wq'>
+            <column caption='revenue in crores' datatype='real' name='[Calculation_0895016989913088]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([net_sales_amount])/10000000' />
+            </column>
+            <column caption='Net Sales Amount' datatype='real' name='[net_sales_amount]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_0895016989913088]' derivation='User' name='[usr:Calculation_0895016989913088:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.14l84c81lduay11doac6x0vss7wq].[usr:Calculation_0895016989913088:qk]' value='*₹#,##0.00 &quot; Cr&quot;' />
+            <format attr='color' field='[federated.14l84c81lduay11doac6x0vss7wq].[usr:Calculation_0895016989913088:qk]' value='#4e79a7' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='font-size' value='28' />
+            <format attr='font-weight' value='bold' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.14l84c81lduay11doac6x0vss7wq].[usr:Calculation_0895016989913088:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{F1FA8819-3AA6-4545-8532-C608C8388232}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#4e79a7'>LENSKART INDIA SALES AND CUSTOMER ANALYSIS</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size sizing-mode='automatic' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='97858' id='17' param='horz' type-v2='layout-flow' w='99018' x='491' y='1071'>
+            <zone h='97858' id='11' param='vert' type-v2='layout-flow' w='99018' x='491' y='1071'>
+              <zone h='6560' id='12' type-v2='title' w='99018' x='491' y='1071'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone fixed-size='163' h='21821' id='3' is-fixed='true' param='vert' type-v2='layout-flow' w='99018' x='491' y='7631'>
+                <zone fixed-size='156' h='21821' id='5' is-fixed='true' layout-strategy-id='distribute-evenly' param='horz' type-v2='layout-flow' w='99018' x='491' y='7631'>
+                  <zone h='17804' id='7' name='TOTAL ORDERS' w='24324' x='1413' y='9639'>
+                    <layout-cache fixed-size-h='115' fixed-size-w='220' type-h='fixed' type-w='fixed' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='17804' id='6' name='TOTAL REVENUE' w='24324' x='25737' y='9639'>
+                    <layout-cache fixed-size-h='115' fixed-size-w='240' type-h='fixed' type-w='fixed' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='17804' id='8' name='AOV' w='24263' x='50061' y='9639'>
+                    <layout-cache fixed-size-h='115' fixed-size-w='180' type-h='fixed' type-w='fixed' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone fixed-size='260' h='17804' id='9' is-fixed='true' name='QTY SOLD' w='24263' x='74324' y='9639'>
+                    <layout-cache fixed-size-h='115' type-h='fixed' type-w='fixed' />
+                    <zone-style>
+                      <format attr='border-color' value='#000000' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='5' />
+                    <format attr='padding' value='10' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone h='69477' id='13' param='horz' type-v2='layout-flow' w='99018' x='491' y='29452'>
+                <zone fixed-size='798' h='69477' id='14' is-fixed='true' name='MONTHLY REVENUE TREND' w='49508' x='491' y='29452'>
+                  <layout-cache minheight='195' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='69477' id='15' name='STATE REVENUE MAP' w='49510' x='49999' y='29452'>
+                  <layout-cache minheight='251' minwidth='202' type-h='scalable' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run bold='true' fontalignment='1' fontcolor='#4e79a7'>LENSKART INDIA SALES AND CUSTOMER ANALYSIS</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='1250' minheight='1250' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='19' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='97858' id='18' param='vert' type-v2='layout-flow' w='99018' x='491' y='1071'>
+                <zone h='6560' id='12' type-v2='title' w='99018' x='491' y='1071'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='135' h='17804' id='7' is-fixed='true' name='TOTAL ORDERS' w='24324' x='1413' y='9639'>
+                  <layout-cache fixed-size-h='115' fixed-size-w='220' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='135' h='17804' id='6' is-fixed='true' name='TOTAL REVENUE' w='24324' x='25737' y='9639'>
+                  <layout-cache fixed-size-h='115' fixed-size-w='240' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='135' h='17804' id='8' is-fixed='true' name='AOV' w='24263' x='50061' y='9639'>
+                  <layout-cache fixed-size-h='115' fixed-size-w='180' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='135' h='17804' id='9' is-fixed='true' name='QTY SOLD' w='24263' x='74324' y='9639'>
+                  <layout-cache fixed-size-h='115' type-h='fixed' type-w='fixed' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='69477' id='14' is-fixed='true' name='MONTHLY REVENUE TREND' w='49508' x='491' y='29452'>
+                  <layout-cache minheight='195' type-h='scalable' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='69477' id='15' is-fixed='true' name='STATE REVENUE MAP' w='49510' x='49999' y='29452'>
+                  <layout-cache minheight='251' minwidth='202' type-h='scalable' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{F30B25E7-179F-4A3D-9C65-DAC06E7D9C9E}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='TOTAL REVENUE'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A8FED575-DDCC-4C1A-8C6C-1E0EDBDDD3F0}' />
+    </window>
+    <window class='worksheet' name='TOTAL ORDERS'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{3FAD0E5E-50D7-4FAB-B453-7824095B506E}' />
+    </window>
+    <window class='worksheet' name='AOV'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{FB8EE898-F989-462B-9D65-8A25590394AE}' />
+    </window>
+    <window class='worksheet' name='QTY SOLD'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+          <strip size='160'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{E1A23958-30C5-422A-AA14-BA0D8B8620E7}' />
+    </window>
+    <window class='worksheet' name='MONTHLY REVENUE TREND'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{2CF35309-CB3F-4CB5-A71C-49FD90917D0A}' />
+    </window>
+    <window class='worksheet' name='CATEGORY PERFORMANCE'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{8D97CE7B-2A6C-4F5A-BBA9-6390BE394F7B}' />
+    </window>
+    <window class='worksheet' name='STATE REVENUE MAP'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.14l84c81lduay11doac6x0vss7wq].[sum:net_sales_amount:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{ECBBDBB0-4737-4436-B75C-B35376769143}' />
+    </window>
+    <window class='worksheet' name='TOP CITIES'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{DF1A693A-E663-47D8-80C3-BAA88CCF5448}' />
+    </window>
+    <window class='worksheet' name='AGE GROUP ANALYSIS'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{DC23106B-0079-4581-BE84-7C0D84F9536C}' />
+    </window>
+    <window class='worksheet' name='SALES BY GENDER'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.14l84c81lduay11doac6x0vss7wq].[none:customer_gender:nk]' type='color' />
+            <card pane-specification-id='0' param='[federated.14l84c81lduay11doac6x0vss7wq].[sum:net_sales_amount:qk]' type='size' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{CD284191-3275-4697-8667-5E11E21D0EE9}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='AOV' />
+        <viewpoint name='MONTHLY REVENUE TREND'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='QTY SOLD' />
+        <viewpoint name='STATE REVENUE MAP'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='TOTAL ORDERS' />
+        <viewpoint name='TOTAL REVENUE' />
+      </viewpoints>
+      <active id='4' />
+      <device-preview visible='true' />
+      <simple-id uuid='{F9C9797D-5516-4C71-921A-2DB19C80E8AD}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
